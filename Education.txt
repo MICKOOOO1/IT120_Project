@@ -2,3 +2,6 @@ Elementary School: Magallanes Central Elementary School
 Year Graduated: 2017
 High School: Fr. Urios Academy of Magallanes Inc.
 Year Graduated: 2023
+College: Caraga State University Cabadbaran Campus
+Program: BSIT
+Year: 3rd Year
