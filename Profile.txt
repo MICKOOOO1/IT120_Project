@@ -5,3 +5,9 @@ Gender: Male
 Age: 20
 Birthday: January 24, 2005
 Contacts: 09919417157
+Birthplace: Cabadbaran City
+Religion: Christian
+Father's Name: Romeo J. Paquio
+Occupation: Self-employed
+Mother's Name: Gaudeline E. Paquio
+Occupation: Housewife
