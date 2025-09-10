@@ -44,7 +44,7 @@ git add .
 git commit -m "All commands added and Test.py remove in Branch4"
 
 git remote add origin https://github.com/MICKOOOO1/IT120_Project.git
-git push -u origin main
+git push -u origin master
 git push -u origin Paquio_B1
 git push -u origin Paquio_B2
 git push -u origin Paquio_B3
